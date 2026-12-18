@@ -4575,9 +4575,22 @@
         "eur_per_kwh": "0.13838",
         "local_start": "2026-12-18T04:00:00+01:00"
       }
+    },
+    {
+      "date": "2026-12-19",
+      "hours": 24,
+      "max": {
+        "eur_per_kwh": "0.16334",
+        "local_start": "2026-12-19T20:00:00+01:00"
+      },
+      "mean_eur_per_kwh": "0.113791",
+      "min": {
+        "eur_per_kwh": "0.06586",
+        "local_start": "2026-12-19T14:00:00+01:00"
+      }
     }
   ],
-  "generated_at_utc": "2026-12-17T19:30:58Z",
+  "generated_at_utc": "2026-12-18T19:31:03Z",
   "schema": "energie.prices.index.v1",
   "source": {
     "attribution": "Fuente: Red Eléctrica (REData)",
