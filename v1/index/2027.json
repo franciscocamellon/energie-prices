@@ -1,0 +1,28 @@
+{
+  "days": [
+    {
+      "date": "2027-01-01",
+      "hours": 24,
+      "max": {
+        "eur_per_kwh": "0.17752",
+        "local_start": "2027-01-01T00:00:00+01:00"
+      },
+      "mean_eur_per_kwh": "0.135482",
+      "min": {
+        "eur_per_kwh": "0.08793",
+        "local_start": "2027-01-01T10:00:00+01:00"
+      }
+    }
+  ],
+  "generated_at_utc": "2026-12-31T19:31:09Z",
+  "schema": "energie.prices.index.v1",
+  "source": {
+    "attribution": "Fuente: Red Eléctrica (REData)",
+    "name": "Red Eléctrica de España (REData)",
+    "series": "PVPC, indicator 1001 (término de energía activa 2.0TD)",
+    "url": "https://www.ree.es/es/datos/apidatos"
+  },
+  "timezone": "Europe/Madrid",
+  "unit": "EUR/kWh",
+  "year": 2027
+}
